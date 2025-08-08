@@ -1,0 +1,37 @@
+/* Custom styles for the Retro Casio theme */
+body {
+    font-family: 'Orbitron', sans-serif; /* A font that looks digital */
+}
+
+.lcd-screen {
+    font-family: 'Orbitron', monospace;
+    background-color: #c4d4c3; /* Classic green-ish LCD background */
+    box-shadow: inset 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.btn {
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease-in-out;
+    border-bottom: 4px solid rgba(0,0,0,0.4); /* 3D button effect */
+    border-right: 2px solid rgba(0,0,0,0.4);
+}
+
+.btn:active {
+    transform: translateY(2px);
+    border-bottom-width: 2px;
+}
+
+/* Grid layout styles */
+.calculator-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 0.75rem; /* A bit tighter gap */
+}
+
+.equals-btn {
+    grid-row: span 2;
+}
+
+.zero-btn {
+    grid-column: span 2;
+}

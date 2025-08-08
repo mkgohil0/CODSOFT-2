@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator - Retro Casio</title>
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Link to Tailwind CSS (for utility classes) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link to Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Main Calculator Container -->
+    <div class="w-full max-w-xs mx-auto bg-gray-300 rounded-xl shadow-lg p-4 border-t border-gray-400">
+        
+        <!-- Header with "Branding" -->
+        <div class="flex justify-between items-center mb-3 px-1">
+            <h1 class="text-xl font-bold text-gray-700">MK</h1>
+            <p class="text-xs text-gray-500">WEB CALCULATOR</p>
+        </div>
+
+        <!-- Display Screen -->
+        <div class="mb-4">
+            <input type="text" id="display" class="lcd-screen w-full text-black text-5xl text-right p-3 rounded-lg focus:outline-none" disabled>
+        </div>
+
+        <!-- Button Grid -->
+        <div class="calculator-grid">
+            <!-- Row 1 -->
+            <button onclick="clearDisplay()" class="btn text-xl bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-md">AC</button>
+            <button onclick="appendToDisplay('/')" class="btn text-xl bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 rounded-md">÷</button>
+            <button onclick="appendToDisplay('*')" class="btn text-xl bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 rounded-md">×</button>
+            <button onclick="deleteLast()" class="btn text-xl bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 rounded-md">DEL</button>
+            
+            <!-- Row 2 -->
+            <button onclick="appendToDisplay('7')" class="btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">7</button>
+            <button onclick="appendToDisplay('8')" class="btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">8</button>
+            <button onclick="appendToDisplay('9')" class="btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">9</button>
+            <button onclick="appendToDisplay('-')" class="btn text-xl bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 rounded-md">-</button>
+
+            <!-- Row 3 -->
+            <button onclick="appendToDisplay('4')" class="btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">4</button>
+            <button onclick="appendToDisplay('5')" class="btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">5</button>
+            <button onclick="appendToDisplay('6')" class="btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">6</button>
+            <button onclick="appendToDisplay('+')" class="btn text-xl bg-gray-600 hover:bg-gray-700 text-white font-bold py-3 rounded-md">+</button>
+
+            <!-- Row 4 & 5 -->
+            <button onclick="appendToDisplay('1')" class="btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">1</button>
+            <button onclick="appendToDisplay('2')" class="btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">2</button>
+            <button onclick="appendToDisplay('3')" class="btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">3</button>
+            <button onclick="calculateResult()" class="equals-btn btn text-xl bg-blue-500 hover:bg-blue-600 text-white font-bold rounded-md">=</button>
+            <button onclick="appendToDisplay('0')" class="zero-btn btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">0</button>
+            <button onclick="appendToDisplay('.')" class="btn text-2xl bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 rounded-md">.</button>
+        </div>
+    </div>
+
+    <!-- Link to the external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
